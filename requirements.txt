@@ -1,0 +1,19 @@
+# ---- Core engine (required) -------------------------------------------------
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+scipy>=1.11
+networkx>=3.0
+joblib>=1.3
+
+# ---- API layer (required to run the FastAPI server) -------------------------
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+
+# ---- Optional accelerators (auto-detected; engine falls back without them) --
+# xgboost>=2.0        # higher-accuracy forecaster; sklearn HistGBR used if absent
+# pulp>=2.7           # alternative MILP backend; scipy.linprog used by default
+
+# ---- Dev -------------------------------------------------------------------
+pytest>=8.0

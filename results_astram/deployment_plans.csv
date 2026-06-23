@@ -1,0 +1,13 @@
+id,cause,corridor,priority,closure,closure_prob,impact,officers,barricades,diversions
+FKID006579,construction,Bellary Road 1,High,True,0.98,89.9,24,31,1
+FKID004255,construction,Old Airport Road,High,True,0.8,89.7,18,19,0
+FKID006066,construction,ORR East 1,High,True,0.97,89.3,24,31,1
+FKID007744,construction,Varthur Road,High,True,0.93,89.2,25,27,1
+FKID002225,construction,Varthur Road,High,True,0.93,89.2,15,19,0
+FKID001211,construction,Varthur Road,High,True,0.93,89.2,15,19,0
+FKID006037,construction,Mysore Road,High,True,0.94,87.8,20,27,1
+FKID007731,construction,ORR West 1,High,True,0.8,87.7,30,31,1
+FKID005849,construction,ORR East 1,High,True,0.91,87.5,24,31,1
+FKID006065,construction,ORR East 1,High,True,0.91,87.5,24,31,1
+FKID004947,construction,Airport New South Road,High,True,0.77,87.1,15,19,0
+FKID006620,construction,Bannerghata Road,High,True,0.95,86.7,21,35,1
